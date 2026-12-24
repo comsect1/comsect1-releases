@@ -16,6 +16,6 @@ Shared binary release & OTA update distribution repository for the **Comsect1 Pr
 
 | Product | Rolling OTA & Installer Tag | NPM / CLI Direct Tarball Install |
 | :--- | :--- | :--- |
-| **Eschaton** | `eschaton-latest` | `npm i -g https://github.com/comsect1/comsect1-releases/releases/download/eschaton-latest/eschaton-latest.tgz` |
+| **Eschaton** | `eschaton-latest` | Windows installer: [eschaton-setup-latest.exe](https://github.com/comsect1/comsect1-releases/releases/download/eschaton-latest/eschaton-setup-latest.exe) |
 | **Orrery** | `orrery-latest` | `npm i -g https://github.com/comsect1/comsect1-releases/releases/download/orrery-latest/orrery-latest.tgz` |
 | **Gantry** | `gantry-latest` | `npm i -g https://github.com/comsect1/comsect1-releases/releases/download/gantry-latest/gantry-latest.tgz` |
